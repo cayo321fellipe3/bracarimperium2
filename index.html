@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BRACAR IMPERIUM | Private Collection</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@200;400;700;900&family=Playfair+Display:ital@1&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+    <div id="cursor"></div>
+    <canvas id="canvas-3d"></canvas>
+
+    <!-- Botão Concierge WhatsApp -->
+    <a href="https://wa.me/5511999999999" class="concierge-float" target="_blank">
+        <div class="online-pulse"></div>
+        <i class="fab fa-whatsapp"></i>
+        <span class="tooltip">Falar com Consultor</span>
+    </a>
+
+    <header>
+        <nav class="nav-bar">
+            <div class="logo">BRACAR<span>IMPERIUM</span></div>
+            <div class="nav-links">
+                <a href="#estoque">Inventário</a>
+                <a href="#servicos">Blindagem</a>
+                <button class="btn-signin" onclick="openModal()">ACESSAR CLUBE</button>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="hero-content">
+                <span class="eyebrow">Luxury Automotive Group</span>
+                <h1>DEFININDO O <br><span class="gold-txt">EXTRAORDINÁRIO</span></h1>
+                <p>A maior curadoria de hipercarros e exemplares de coleção da América Latina.</p>
+                <div class="hero-actions">
+                    <button class="btn-gold" onclick="scrollToId('estoque')">Explorar Estoque</button>
+                    <button class="btn-outline">Nossa História</button>
+                </div>
+            </div>
+        </section>
+
+        <section id="estoque" class="inventory">
+            <div class="section-head">
+                <h2>Galeria de Exclusividades</h2>
+                <div class="line"></div>
+            </div>
+            <div class="car-grid" id="car-display">
+                <!-- Injetado via JS -->
+            </div>
+        </section>
+    </main>
+
+    <footer id="servicos">
+        <div class="footer-wrap">
+            <div class="footer-box">
+                <div class="logo">BRACAR<span>IMPERIUM</span></div>
+                <p>Av. Europa, 1200 - São Paulo, SP</p>
+            </div>
+            <div class="footer-box">
+                <h4>Serviços</h4>
+                <p>Blindagem Nível IV</p>
+                <p>Importação Direta</p>
+                <p>Manutenção Especializada</p>
+            </div>
+            <div class="footer-box">
+                <h4>Contato</h4>
+                <p>0800 555 9000</p>
+                <p>atendimento@bracar.com.br</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- MODAL SIGN-IN / REGISTER -->
+    <div id="modal-auth" class="modal-overlay">
+        <div class="modal-card">
+            <button class="close-modal" onclick="closeModal()">&times;</button>
+            <div class="modal-tabs">
+                <button id="tab-login" class="active" onclick="switchTab('login')">Entrar</button>
+                <button id="tab-reg" onclick="switchTab('reg')">Registrar</button>
+            </div>
+
+            <!-- Login Form -->
+            <form id="form-login" class="auth-form active">
+                <div class="input-group">
+                    <label>E-mail de Membro</label>
+                    <input type="email" placeholder="usuario@exemplo.com">
+                </div>
+                <div class="input-group">
+                    <label>Senha</label>
+                    <input type="password" placeholder="••••••••">
+                </div>
+                <button type="submit" class="btn-gold">Acessar Inventário Privado</button>
+            </form>
+
+            <!-- Register Form -->
+            <form id="form-reg" class="auth-form">
+                <div class="input-group">
+                    <label>Nome Completo</label>
+                    <input type="text" placeholder="Nome Sobrenome">
+                </div>
+                <div class="input-group">
+                    <label>Telefone / WhatsApp</label>
+                    <input type="tel" placeholder="+55 (11) 99999-9999">
+                </div>
+                <div class="input-group">
+                    <label>Seu melhor E-mail</label>
+                    <input type="email" placeholder="email@exemplo.com">
+                </div>
+                <button type="submit" class="btn-gold">Solicitar Convite</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
